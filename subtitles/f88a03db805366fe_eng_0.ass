@@ -1,0 +1,498 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.66,0:00:04.90,Default,,0,0,0,,[theme music playing]
+Dialogue: 0,0:00:25.46,0:00:26.66,Default,,0,0,0,,-Am I invited?\N-Am I invited?
+Dialogue: 0,0:00:26.74,0:00:28.18,Default,,0,0,0,,-Am I invited?\N-Am I invited?
+Dialogue: 0,0:00:28.26,0:00:30.70,Default,,0,0,0,,Guys! Guys!\NLet me cut to the chase here, all right?
+Dialogue: 0,0:00:31.22,0:00:32.38,Default,,0,0,0,,You're all invited.
+Dialogue: 0,0:00:32.50,0:00:36.14,Default,,0,0,0,,Yay! A high-school party,\Nand we're all invited!
+Dialogue: 0,0:00:36.22,0:00:39.14,Default,,0,0,0,,None of you are invited!
+Dialogue: 0,0:00:39.26,0:00:40.42,Default,,0,0,0,,Oh, hi, Rachel.
+Dialogue: 0,0:00:40.66,0:00:42.46,Default,,0,0,0,,My party is for young adults,
+Dialogue: 0,0:00:42.54,0:00:44.82,Default,,0,0,0,,not old babies!
+Dialogue: 0,0:00:44.90,0:00:45.78,Default,,0,0,0,,Tsk-tsk-tsk.
+Dialogue: 0,0:00:45.86,0:00:47.70,Default,,0,0,0,,Rachel, Rachel, Rachel.
+Dialogue: 0,0:00:47.78,0:00:52.22,Default,,0,0,0,,Wouldn't it be a shame if Mom and Dad\Nfound out about your secret party?
+Dialogue: 0,0:00:52.30,0:00:53.30,Default,,0,0,0,,[all] Tsk-tsk-tsk.
+Dialogue: 0,0:00:53.38,0:00:55.62,Default,,0,0,0,,Rachel, Rachel, Rachel.
+Dialogue: 0,0:00:56.78,0:00:58.66,Default,,0,0,0,,-Fine. You can come.\N-[Tobias] Awesome.
+Dialogue: 0,0:00:58.74,0:00:59.90,Default,,0,0,0,,But you all have to bring...
+Dialogue: 0,0:00:59.98,0:01:02.46,Default,,0,0,0,,-a date!\N-[all] A date?
+Dialogue: 0,0:01:02.54,0:01:03.62,Default,,0,0,0,,Uh-huh.
+Dialogue: 0,0:01:04.46,0:01:05.42,Default,,0,0,0,,Good luck.
+Dialogue: 0,0:01:05.98,0:01:08.38,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:01:09.30,0:01:10.22,Default,,0,0,0,,What's a date?
+Dialogue: 0,0:01:10.74,0:01:12.42,Default,,0,0,0,,Hey! What's a date?
+Dialogue: 0,0:01:13.62,0:01:16.22,Default,,0,0,0,,Hmm, a secret house party, eh?
+Dialogue: 0,0:01:17.02,0:01:19.70,Default,,0,0,0,,I'd better tell Principal Brown.
+Dialogue: 0,0:01:20.94,0:01:24.10,Default,,0,0,0,,[Gumball] All right, buddy,\Nlet's make a list of possible dates.
+Dialogue: 0,0:01:24.22,0:01:25.54,Default,,0,0,0,,What's a date?
+Dialogue: 0,0:01:25.62,0:01:27.74,Default,,0,0,0,,-[beeps]\N-Date. D-A-T-E.
+Dialogue: 0,0:01:27.82,0:01:30.02,Default,,0,0,0,,Social activity undertaken\Nby two people to assess
+Dialogue: 0,0:01:30.10,0:01:32.10,Default,,0,0,0,,their suitability for a relationship.
+Dialogue: 0,0:01:33.34,0:01:35.42,Default,,0,0,0,,It is also a fruit that makes you poop.
+Dialogue: 0,0:01:35.94,0:01:37.22,Default,,0,0,0,,Yeah...
+Dialogue: 0,0:01:37.34,0:01:38.66,Default,,0,0,0,,Thanks?
+Dialogue: 0,0:01:38.74,0:01:40.74,Default,,0,0,0,,Hey, what about Penny?
+Dialogue: 0,0:01:40.82,0:01:42.26,Default,,0,0,0,,Huh, Penny?
+Dialogue: 0,0:01:42.98,0:01:44.82,Default,,0,0,0,,{\i1}Oh, no, no, no.{\i0}
+Dialogue: 0,0:01:44.90,0:01:47.18,Default,,0,0,0,,{\i1}I just like her as a friend.{\i0}
+Dialogue: 0,0:01:47.74,0:01:49.58,Default,,0,0,0,,Why are your eyes shaped like hearts?
+Dialogue: 0,0:01:49.66,0:01:51.86,Default,,0,0,0,,-Allergies.\N-Oh.
+Dialogue: 0,0:01:51.94,0:01:53.58,Default,,0,0,0,,Well, what about Carrie?
+Dialogue: 0,0:01:53.66,0:01:57.42,Default,,0,0,0,,-[Gumball]{\i1} Carrie. She's got spirit{\i0}.\N-[munching]
+Dialogue: 0,0:01:57.66,0:01:59.82,Default,,0,0,0,,{\i1}I'll put her in the "maybes." Next.{\i0}
+Dialogue: 0,0:01:59.90,0:02:00.98,Default,,0,0,0,,{\i1}Teri.{\i0}
+Dialogue: 0,0:02:01.06,0:02:03.82,Default,,0,0,0,,{\i1}Nicely drawn features but a little flat.{\i0}
+Dialogue: 0,0:02:03.94,0:02:06.14,Default,,0,0,0,,I'll put her in the "possiblys." Hmm.
+Dialogue: 0,0:02:06.26,0:02:08.54,Default,,0,0,0,,{\i1}Carmen, prickly but smart.{\i0}
+Dialogue: 0,0:02:08.66,0:02:09.78,Default,,0,0,0,,{\i1}Interesting.{\i0}
+Dialogue: 0,0:02:09.86,0:02:12.02,Default,,0,0,0,,Um, Sussie.
+Dialogue: 0,0:02:14.62,0:02:15.42,Default,,0,0,0,,No.
+Dialogue: 0,0:02:17.34,0:02:18.18,Default,,0,0,0,,What's that?
+Dialogue: 0,0:02:19.38,0:02:24.22,Default,,0,0,0,,"Would you be the jelly\Nin my peanut butter sandwich?"
+Dialogue: 0,0:02:24.34,0:02:25.42,Default,,0,0,0,,Hmm.
+Dialogue: 0,0:02:26.66,0:02:28.54,Default,,0,0,0,,What do you say, Gumball?
+Dialogue: 0,0:02:28.62,0:02:30.54,Default,,0,0,0,,Eh, no, thanks. I already ate.
+Dialogue: 0,0:02:31.58,0:02:34.18,Default,,0,0,0,,All right, buddy, it's date time!
+Dialogue: 0,0:02:35.86,0:02:38.14,Default,,0,0,0,,Hey, Masami! Want to be my date?
+Dialogue: 0,0:02:38.22,0:02:40.86,Default,,0,0,0,,You're not really my type\N'cause I usually like attractive girls,
+Dialogue: 0,0:02:40.98,0:02:43.02,Default,,0,0,0,,but, hey, beggars can't be choosers!
+Dialogue: 0,0:02:44.14,0:02:45.70,Default,,0,0,0,,You are{\i1} {\i0}a girl, right?
+Dialogue: 0,0:02:46.26,0:02:47.94,Default,,0,0,0,,What? [screams]
+Dialogue: 0,0:02:49.02,0:02:49.86,Default,,0,0,0,,[coughs]
+Dialogue: 0,0:02:50.50,0:02:52.54,Default,,0,0,0,,How about you, Teri? You look desperate.
+Dialogue: 0,0:02:55.74,0:02:57.82,Default,,0,0,0,,-Was that a slap?\N-Yes.
+Dialogue: 0,0:02:58.06,0:02:59.42,Default,,0,0,0,,Uh, ouch?
+Dialogue: 0,0:03:00.22,0:03:03.34,Default,,0,0,0,,Ah. Hey, Sussie, it's your lucky day.
+Dialogue: 0,0:03:03.46,0:03:05.94,Default,,0,0,0,,You're my date for the party.\NWhat do you say?
+Dialogue: 0,0:03:07.62,0:03:09.06,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:03:10.94,0:03:11.98,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:03:12.14,0:03:12.98,Default,,0,0,0,,Date fail!
+Dialogue: 0,0:03:13.06,0:03:14.70,Default,,0,0,0,,Come on, prickles, let's roll!
+Dialogue: 0,0:03:15.34,0:03:16.34,Default,,0,0,0,,Aw!
+Dialogue: 0,0:03:17.50,0:03:19.26,Default,,0,0,0,,[Richard] Oh, cheer up, Gumball.
+Dialogue: 0,0:03:19.34,0:03:21.86,Default,,0,0,0,,When I was your age,\NI needed a date for a party,
+Dialogue: 0,0:03:21.94,0:03:23.74,Default,,0,0,0,,and what I said to her was...
+Dialogue: 0,0:03:23.82,0:03:25.82,Default,,0,0,0,,[mumbling]
+Dialogue: 0,0:03:25.98,0:03:28.62,Default,,0,0,0,,...and 20 years later,\Nwe're still married.
+Dialogue: 0,0:03:28.70,0:03:31.02,Default,,0,0,0,,Oh, Dad, you make it sound so easy.
+Dialogue: 0,0:03:31.14,0:03:34.10,Default,,0,0,0,,Are you sure\Nyou've asked every girl in class?
+Dialogue: 0,0:03:34.22,0:03:36.30,Default,,0,0,0,,-You didn't ask Penny.\N-Penny?
+Dialogue: 0,0:03:36.38,0:03:37.22,Default,,0,0,0,,She's too hot.
+Dialogue: 0,0:03:37.30,0:03:41.30,Default,,0,0,0,,Not-- Not hot. Not... my type.\NNot my type. [chuckles nervously]
+Dialogue: 0,0:03:43.74,0:03:45.14,Default,,0,0,0,,Well, if it's not Penny,
+Dialogue: 0,0:03:45.22,0:03:47.58,Default,,0,0,0,,there's still one girl you haven't asked.
+Dialogue: 0,0:03:47.66,0:03:48.70,Default,,0,0,0,,Really? Who?
+Dialogue: 0,0:03:49.94,0:03:51.54,Default,,0,0,0,,Oh, her.
+Dialogue: 0,0:03:53.34,0:03:55.06,Default,,0,0,0,,[phone ringing]
+Dialogue: 0,0:03:56.50,0:03:58.86,Default,,0,0,0,,Hi, this is Gumball Watterson calling.
+Dialogue: 0,0:03:58.94,0:04:00.78,Default,,0,0,0,,Will you be my date for the party?
+Dialogue: 0,0:04:01.38,0:04:02.34,Default,,0,0,0,,Uh...
+Dialogue: 0,0:04:02.42,0:04:05.82,Default,,0,0,0,,No, you weren't exactly\Nthe first girl I asked, but...
+Dialogue: 0,0:04:05.90,0:04:07.10,Default,,0,0,0,,No! No, no, no! Don't hang up!
+Dialogue: 0,0:04:07.18,0:04:08.74,Default,,0,0,0,,Please, I can beg.
+Dialogue: 0,0:04:10.58,0:04:12.42,Default,,0,0,0,,Yes, I'm on my knees.
+Dialogue: 0,0:04:12.54,0:04:13.98,Default,,0,0,0,,Hey, I'm not saying that!
+Dialogue: 0,0:04:14.10,0:04:16.18,Default,,0,0,0,,No! No, no, no! Please, don't hang up!
+Dialogue: 0,0:04:16.30,0:04:17.34,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:04:17.46,0:04:23.18,Default,,0,0,0,,Fine. I, Gumball Watterson,\Nhave a stupid face stuck on a big,
+Dialogue: 0,0:04:23.26,0:04:28.46,Default,,0,0,0,,stupid head with a tiny, stupid brain,\Nand stupid is my favorite color.
+Dialogue: 0,0:04:29.38,0:04:30.90,Default,,0,0,0,,[gasps] You will?
+Dialogue: 0,0:04:31.02,0:04:33.58,Default,,0,0,0,,Thank you, thank you, thank you so much!
+Dialogue: 0,0:04:33.70,0:04:34.54,Default,,0,0,0,,I'll pick you up at 8:00.
+Dialogue: 0,0:04:36.42,0:04:37.22,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:04:38.22,0:04:39.06,Default,,0,0,0,,Yes!
+Dialogue: 0,0:04:39.18,0:04:40.38,Default,,0,0,0,,See, Darwin?
+Dialogue: 0,0:04:40.46,0:04:42.30,Default,,0,0,0,,No girl can resist me.
+Dialogue: 0,0:04:45.78,0:04:47.66,Default,,0,0,0,,I'm so proud of you.
+Dialogue: 0,0:04:47.74,0:04:50.74,Default,,0,0,0,,My baby boy's becoming a man!
+Dialogue: 0,0:04:50.82,0:04:53.10,Default,,0,0,0,,Hmm. Yeah. Keep it together, Dad.
+Dialogue: 0,0:04:53.22,0:04:55.94,Default,,0,0,0,,It seems like only yesterday\Nwe were watching
+Dialogue: 0,0:04:56.02,0:04:58.02,Default,,0,0,0,,{\i1}Daisy the Donkey {\i0}together.
+Dialogue: 0,0:04:58.10,0:05:00.22,Default,,0,0,0,,Dad, that was yesterday.
+Dialogue: 0,0:05:00.30,0:05:03.14,Default,,0,0,0,,Well, it feels like a long time ago.
+Dialogue: 0,0:05:03.62,0:05:05.26,Default,,0,0,0,,And look at you now!
+Dialogue: 0,0:05:05.38,0:05:06.98,Default,,0,0,0,,Dating a girl!
+Dialogue: 0,0:05:16.06,0:05:17.74,Default,,0,0,0,,-Hey.\N-Hello.
+Dialogue: 0,0:05:17.82,0:05:18.62,Default,,0,0,0,,Hi, Penny.
+Dialogue: 0,0:05:19.06,0:05:20.98,Default,,0,0,0,,Yeah. Hi, Gumball.
+Dialogue: 0,0:05:22.86,0:05:26.74,Default,,0,0,0,,So, uh... I didn't realize\Nyou were coming with Hector.
+Dialogue: 0,0:05:26.82,0:05:29.18,Default,,0,0,0,,I didn't realize you like lizard breath.
+Dialogue: 0,0:05:31.10,0:05:32.18,Default,,0,0,0,,Hmm.
+Dialogue: 0,0:05:35.74,0:05:37.38,Default,,0,0,0,,I feel awkward.
+Dialogue: 0,0:05:38.26,0:05:41.14,Default,,0,0,0,,Oh, more guests have arrived.
+Dialogue: 0,0:05:41.22,0:05:42.78,Default,,0,0,0,,Shall we make our move?
+Dialogue: 0,0:05:42.86,0:05:44.26,Default,,0,0,0,,Patience, Nigel.
+Dialogue: 0,0:05:44.34,0:05:47.10,Default,,0,0,0,,Let's wait until it's in full swing.
+Dialogue: 0,0:05:49.54,0:05:51.30,Default,,0,0,0,,Ugh. Tobias!
+Dialogue: 0,0:05:51.50,0:05:54.62,Default,,0,0,0,,More of your dweeb, loser,\Nbaby friends have arrived.
+Dialogue: 0,0:05:55.38,0:05:59.86,Default,,0,0,0,,[panting] Guys! Guys!\NThis party is totally off the hook!
+Dialogue: 0,0:05:59.94,0:06:02.30,Default,,0,0,0,,[music playing]
+Dialogue: 0,0:06:02.38,0:06:05.74,Default,,0,0,0,,[scatting and humming]
+Dialogue: 0,0:06:06.42,0:06:08.50,Default,,0,0,0,,Anyone for more tea?
+Dialogue: 0,0:06:08.58,0:06:09.70,Default,,0,0,0,,Don't mind if I do.
+Dialogue: 0,0:06:09.78,0:06:10.90,Default,,0,0,0,,Whoo-ho!
+Dialogue: 0,0:06:11.06,0:06:12.82,Default,,0,0,0,,This is such fun!
+Dialogue: 0,0:06:16.94,0:06:19.86,Default,,0,0,0,,This{\i1} {\i0}is a high-school party?
+Dialogue: 0,0:06:19.94,0:06:21.22,Default,,0,0,0,,I know.
+Dialogue: 0,0:06:21.30,0:06:22.62,Default,,0,0,0,,It's awesome!
+Dialogue: 0,0:06:22.74,0:06:24.06,Default,,0,0,0,,Whee!
+Dialogue: 0,0:06:24.58,0:06:25.86,Default,,0,0,0,,Want to dance?
+Dialogue: 0,0:06:26.46,0:06:27.42,Default,,0,0,0,,You go ahead.
+Dialogue: 0,0:06:27.50,0:06:29.06,Default,,0,0,0,,I'll join you later.
+Dialogue: 0,0:06:29.14,0:06:32.86,Default,,0,0,0,,-Wow! Wow!\N-[laughing]
+Dialogue: 0,0:06:32.94,0:06:34.62,Default,,0,0,0,,I'm having the time of my life!
+Dialogue: 0,0:06:34.70,0:06:35.70,Default,,0,0,0,,[doorbell rings]
+Dialogue: 0,0:06:37.98,0:06:40.58,Default,,0,0,0,,This party is busted!
+Dialogue: 0,0:06:42.42,0:06:45.02,Default,,0,0,0,,Busted wide open!
+Dialogue: 0,0:06:45.14,0:06:46.02,Default,,0,0,0,,Busted.
+Dialogue: 0,0:06:46.14,0:06:48.14,Default,,0,0,0,,Now for some real music!
+Dialogue: 0,0:06:48.82,0:06:50.30,Default,,0,0,0,,[rock music playing]
+Dialogue: 0,0:06:50.94,0:06:53.02,Default,,0,0,0,,-Yaaaa!\N-Yaaa!
+Dialogue: 0,0:06:54.74,0:06:57.06,Default,,0,0,0,,-[Lucy] Rock!\N-[all] Rock!
+Dialogue: 0,0:07:03.70,0:07:04.50,Default,,0,0,0,,Hey, look!
+Dialogue: 0,0:07:04.58,0:07:06.70,Default,,0,0,0,,I'm gonna throw the TV out of the window!
+Dialogue: 0,0:07:06.78,0:07:08.18,Default,,0,0,0,,Please-- allow me.
+Dialogue: 0,0:07:08.86,0:07:10.74,Default,,0,0,0,,No! Not the TV!
+Dialogue: 0,0:07:10.86,0:07:11.78,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:07:15.86,0:07:18.06,Default,,0,0,0,,That's my girl! Whoo-hoo!
+Dialogue: 0,0:07:19.70,0:07:22.42,Default,,0,0,0,,[cheering]
+Dialogue: 0,0:07:23.70,0:07:25.90,Default,,0,0,0,,Hey, dude, I'm trying to sleep here!
+Dialogue: 0,0:07:25.98,0:07:26.82,Default,,0,0,0,,Sorry.
+Dialogue: 0,0:07:26.98,0:07:29.02,Default,,0,0,0,,[crying]
+Dialogue: 0,0:07:29.22,0:07:31.10,Default,,0,0,0,,-Hello!\N-[continues crying]
+Dialogue: 0,0:07:31.18,0:07:33.06,Default,,0,0,0,,Hey, why are you crying?
+Dialogue: 0,0:07:33.14,0:07:36.10,Default,,0,0,0,,Because this is the worst party ever!
+Dialogue: 0,0:07:36.18,0:07:40.90,Default,,0,0,0,,I invited everybody,\Nand none of my friends turned up!
+Dialogue: 0,0:07:40.98,0:07:43.94,Default,,0,0,0,,Well, we all came, and we're your friends.
+Dialogue: 0,0:07:44.82,0:07:46.70,Default,,0,0,0,,You guys aren't my friends.
+Dialogue: 0,0:07:46.78,0:07:48.38,Default,,0,0,0,,You just trashed my parents' house!
+Dialogue: 0,0:07:48.46,0:07:51.74,Default,,0,0,0,,-[glass shattering]\N-[laughing]
+Dialogue: 0,0:07:51.82,0:07:53.58,Default,,0,0,0,,Don't worry. I'll tidy it up.
+Dialogue: 0,0:07:53.66,0:07:54.62,Default,,0,0,0,,Yeah, sure.
+Dialogue: 0,0:07:54.70,0:07:57.02,Default,,0,0,0,,-You're gonna tidy all this up?\N-Of course!
+Dialogue: 0,0:07:57.10,0:07:58.82,Default,,0,0,0,,Don't you know I'm part sucker fish?
+Dialogue: 0,0:08:00.26,0:08:02.38,Default,,0,0,0,,Thanks. What's your name?
+Dialogue: 0,0:08:02.46,0:08:04.82,Default,,0,0,0,,Darwin Raglan Caspian
+Dialogue: 0,0:08:04.90,0:08:07.34,Default,,0,0,0,,Ahab Poseidon Nicodemius
+Dialogue: 0,0:08:07.46,0:08:08.46,Default,,0,0,0,,Watterson III.
+Dialogue: 0,0:08:08.58,0:08:12.22,Default,,0,0,0,,[laughs] You don't seem so bad for a kid.
+Dialogue: 0,0:08:13.30,0:08:14.74,Default,,0,0,0,,[dance music playing]
+Dialogue: 0,0:08:15.66,0:08:18.14,Default,,0,0,0,,[snoring]
+Dialogue: 0,0:08:25.50,0:08:27.74,Default,,0,0,0,,[laughs] I'm doing the mashed potato!
+Dialogue: 0,0:08:29.02,0:08:30.74,Default,,0,0,0,,[gasps] Thirsty!
+Dialogue: 0,0:08:37.58,0:08:39.50,Default,,0,0,0,,Hey. How's your date?
+Dialogue: 0,0:08:39.58,0:08:41.74,Default,,0,0,0,,Great. How's yours?
+Dialogue: 0,0:08:41.82,0:08:43.90,Default,,0,0,0,,Hector's not really my type.
+Dialogue: 0,0:08:45.54,0:08:48.66,Default,,0,0,0,,Gumball, do you remember that paper plane?
+Dialogue: 0,0:08:48.78,0:08:50.26,Default,,0,0,0,,Um...
+Dialogue: 0,0:08:50.38,0:08:51.30,Default,,0,0,0,,Oh, yeah.
+Dialogue: 0,0:08:51.38,0:08:54.34,Default,,0,0,0,,"Will you be the jelly\Nin my peanut butter sandwich"?
+Dialogue: 0,0:08:54.78,0:08:55.74,Default,,0,0,0,,I wasn't really hungry.
+Dialogue: 0,0:08:55.82,0:08:57.10,Default,,0,0,0,,No, silly.
+Dialogue: 0,0:08:57.26,0:08:58.74,Default,,0,0,0,,I{\i1} {\i0}was the peanut butter.
+Dialogue: 0,0:08:58.82,0:09:00.90,Default,,0,0,0,,What? Oh...
+Dialogue: 0,0:09:00.98,0:09:03.22,Default,,0,0,0,,I was supposed to be the jelly, wasn't I?
+Dialogue: 0,0:09:03.30,0:09:05.78,Default,,0,0,0,,You seriously didn't understand?
+Dialogue: 0,0:09:05.90,0:09:08.42,Default,,0,0,0,,Uh... No.
+Dialogue: 0,0:09:08.50,0:09:11.74,Default,,0,0,0,,Hey, Tina, can I have the next dance?
+Dialogue: 0,0:09:11.82,0:09:13.94,Default,,0,0,0,,-You can have this one.\N-[thud]
+Dialogue: 0,0:09:26.58,0:09:27.42,Default,,0,0,0,,Finished!
+Dialogue: 0,0:09:27.50,0:09:28.62,Default,,0,0,0,,Darwin!
+Dialogue: 0,0:09:28.78,0:09:31.42,Default,,0,0,0,,You're the best kid ever!
+Dialogue: 0,0:09:31.74,0:09:33.42,Default,,0,0,0,,How come you don't have a girlfriend?
+Dialogue: 0,0:09:33.58,0:09:35.46,Default,,0,0,0,,What do I need a girlfriend for?
+Dialogue: 0,0:09:35.62,0:09:37.22,Default,,0,0,0,,This. Mwah.
+Dialogue: 0,0:09:37.62,0:09:40.10,Default,,0,0,0,,[whispers] Everything is so clear now.
+Dialogue: 0,0:09:43.74,0:09:46.10,Default,,0,0,0,,-Is he gonna be all right?\N-Yeah, yeah, he'll be fine.
+Dialogue: 0,0:09:46.22,0:09:47.26,Default,,0,0,0,,Uh...
+Dialogue: 0,0:09:47.34,0:09:48.82,Default,,0,0,0,,-Penny?\N-Yes?
+Dialogue: 0,0:09:51.82,0:09:56.54,Default,,0,0,0,,Um, I was thinking about the,\Nyou know, next party.
+Dialogue: 0,0:09:56.74,0:09:58.62,Default,,0,0,0,,Maybe you could be the sandwich
+Dialogue: 0,0:09:58.70,0:10:02.18,Default,,0,0,0,,in my peanut-jelly-butter...\NYou know what I mean.
+Dialogue: 0,0:10:02.54,0:10:05.22,Default,,0,0,0,,Yeah. I'd love to.
+Dialogue: 0,0:10:07.42,0:10:08.66,Default,,0,0,0,,[horn honking]
+Dialogue: 0,0:10:16.10,0:10:17.70,Default,,0,0,0,,I think your dad's here.
+Dialogue: 0,0:10:17.78,0:10:19.50,Default,,0,0,0,,Oh, well. Time to go.
+Dialogue: 0,0:10:20.22,0:10:21.22,Default,,0,0,0,,I guess.
+Dialogue: 0,0:10:21.42,0:10:22.42,Default,,0,0,0,,Come on, buddy.
+Dialogue: 0,0:10:22.50,0:10:23.46,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:10:23.62,0:10:24.78,Default,,0,0,0,,Thanks for the party!
+Dialogue: 0,0:10:25.26,0:10:26.42,Default,,0,0,0,,I love you, Penny!
+Dialogue: 0,0:10:26.50,0:10:27.86,Default,,0,0,0,,What did I say that for?
+Dialogue: 0,0:10:29.06,0:10:30.98,Default,,0,0,0,,Is that really the best we can do?
+Dialogue: 0,0:10:31.10,0:10:33.42,Default,,0,0,0,,I think he's awesome.
+Dialogue: 0,0:10:38.46,0:10:40.22,Default,,0,0,0,,I like the new one better.
+Dialogue: 0,0:10:40.30,0:10:42.78,Default,,0,0,0,,Who? What? Penny?\NOh, no, I don't love her.
+Dialogue: 0,0:10:42.86,0:10:43.90,Default,,0,0,0,,I mean, love her.
+Dialogue: 0,0:10:43.98,0:10:45.30,Default,,0,0,0,,I mean, like her.
+Dialogue: 0,0:10:45.62,0:10:46.98,Default,,0,0,0,,Can we go home, please?
+Dialogue: 0,0:10:47.10,0:10:49.82,Default,,0,0,0,,And how was the party for you{\i1}, {\i0}Darwin?
+Dialogue: 0,0:10:49.90,0:10:52.90,Default,,0,0,0,,I don't know how to\Nexactly put it into words, but...
+Dialogue: 0,0:10:54.02,0:10:57.98,Default,,0,0,0,,[yodeling]
+Dialogue: 0,0:11:05.18,0:11:06.18,Default,,0,0,0,,[keys clinking]
+Dialogue: 0,0:11:06.50,0:11:07.34,Default,,0,0,0,,[door opens]
+Dialogue: 0,0:11:08.14,0:11:09.18,Default,,0,0,0,,[door closes]
+Dialogue: 0,0:11:09.98,0:11:11.34,Default,,0,0,0,,[Tobias' mom] See? Didn't I tell you
+Dialogue: 0,0:11:11.42,0:11:13.94,Default,,0,0,0,,we could trust\NRachel and Tobias while we were away?
+Dialogue: 0,0:11:14.02,0:11:16.18,Default,,0,0,0,,[Tobias' dad scoffs] Wait till we see\Nthe phone bill.
+Dialogue: 0,0:11:26.02,0:11:30.18,Default,,0,0,0,,Look, Darwin.\NWe waited more than seven months for this.
+Dialogue: 0,0:11:30.26,0:11:33.54,Default,,0,0,0,,I know! We waited so long,\NI had time to grow hair.
+Dialogue: 0,0:11:33.62,0:11:34.46,Default,,0,0,0,,Huh?
+Dialogue: 0,0:11:34.74,0:11:35.54,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:11:35.62,0:11:37.18,Default,,0,0,0,,-May I touch it?\N-You may.
+Dialogue: 0,0:11:38.14,0:11:40.42,Default,,0,0,0,,-Nice.\N-Thanks.
+Dialogue: 0,0:11:40.82,0:11:42.66,Default,,0,0,0,,Come on! Put the game on!
+Dialogue: 0,0:11:42.74,0:11:44.34,Default,,0,0,0,,Come on, come on.
+Dialogue: 0,0:11:44.42,0:11:45.66,Default,,0,0,0,,Oh, there you are.
+Dialogue: 0,0:11:48.38,0:11:51.70,Default,,0,0,0,,-There's something wrong with it!\N-Try the other way around!
+Dialogue: 0,0:11:51.78,0:11:53.22,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:11:53.34,0:11:54.42,Default,,0,0,0,,[Darwin] Come on!
+Dialogue: 0,0:11:54.50,0:11:56.66,Default,,0,0,0,,Can't you see I'm practically\Nflipping my flippers?
+Dialogue: 0,0:11:56.74,0:11:59.14,Default,,0,0,0,,-What is that supposed to mean?\N-It means put the game on!
+Dialogue: 0,0:11:59.22,0:12:01.26,Default,,0,0,0,,I can't! It's not working!
+Dialogue: 0,0:12:02.58,0:12:04.18,Default,,0,0,0,,I think we got stiffed.
+Dialogue: 0,0:12:06.74,0:12:08.78,Default,,0,0,0,,I'm sorry, kids, but it's store policy.
+Dialogue: 0,0:12:08.90,0:12:11.94,Default,,0,0,0,,-I can't give you a refund.\N-What? You have to!
+Dialogue: 0,0:12:12.02,0:12:14.78,Default,,0,0,0,,We asked you a ton of questions\Nbefore we bought it, remember?
+Dialogue: 0,0:12:14.86,0:12:16.50,Default,,0,0,0,,-What's bigger-- a lion or a tiger?\N-A tiger.
+Dialogue: 0,0:12:16.58,0:12:18.74,Default,,0,0,0,,-Why is the sky blue?\N-Diffraction of light through nitrogen.
+Dialogue: 0,0:12:18.82,0:12:21.42,Default,,0,0,0,,-Can anything escape from a black hole?\N-Not unless it's a superheated quasar.
+Dialogue: 0,0:12:21.54,0:12:26.18,Default,,0,0,0,,-What is 2,352 times 1,035?\N-2,434,320.
+Dialogue: 0,0:12:26.30,0:12:27.90,Default,,0,0,0,,If you know all this stuff,\Nhow come you're a store clerk?
+Dialogue: 0,0:12:28.02,0:12:29.66,Default,,0,0,0,,-Look, you want this game or not?\N-We'll take it.
+Dialogue: 0,0:12:29.74,0:12:32.14,Default,,0,0,0,,Actually, you never asked me\Nanything about the game.
+Dialogue: 0,0:12:32.22,0:12:33.50,Default,,0,0,0,,Oh, you're right.
+Dialogue: 0,0:12:33.66,0:12:35.50,Default,,0,0,0,,But whatever!\NYou have to give us a refund!
+Dialogue: 0,0:12:35.58,0:12:36.82,Default,,0,0,0,,It's been less than 24 hours!
+Dialogue: 0,0:12:36.94,0:12:39.94,Default,,0,0,0,,Look, guys, if it was up to me,\NI'd totally give you a refund,
+Dialogue: 0,0:12:40.02,0:12:41.66,Default,,0,0,0,,but the manager won't allow it.
+Dialogue: 0,0:12:41.74,0:12:42.98,Default,,0,0,0,,[electronic noises]
+Dialogue: 0,0:12:43.10,0:12:45.38,Default,,0,0,0,,[laughs nervously] I'm... I'm sorry,\Nbut that's the way it is.
+Dialogue: 0,0:12:45.46,0:12:47.42,Default,,0,0,0,,Thanks for shopping at Ripley 2000.
+Dialogue: 0,0:12:47.58,0:12:50.42,Default,,0,0,0,,This is not the end of it,\NLarry Needlemeyer!
+Dialogue: 0,0:12:50.50,0:12:51.70,Default,,0,0,0,,Mark my words!
+Dialogue: 0,0:12:51.78,0:12:54.38,Default,,0,0,0,,We will get a refund!
+Dialogue: 0,0:12:58.66,0:13:00.86,Default,,0,0,0,,-Hi, Larry. Can we have a refund, please?\N-Get out of here!
+Dialogue: 0,0:13:01.58,0:13:02.78,Default,,0,0,0,,Ripley 2000.
+Dialogue: 0,0:13:03.02,0:13:04.50,Default,,0,0,0,,More like "rip-off" 2000!
+Dialogue: 0,0:13:04.58,0:13:06.26,Default,,0,0,0,,Why is it 2000, anyway?
+Dialogue: 0,0:13:06.34,0:13:08.34,Default,,0,0,0,,It's not like it's the future anymore!
+Dialogue: 0,0:13:08.78,0:13:10.82,Default,,0,0,0,,[phone rings]
+Dialogue: 0,0:13:10.98,0:13:12.82,Default,,0,0,0,,Hi. Yes, Mr. Manager. I, uh...
+Dialogue: 0,0:13:12.90,0:13:15.50,Default,,0,0,0,,No, sir, I certainly didn't\Ngive a refund to those kids.
+Dialogue: 0,0:13:15.58,0:13:17.66,Default,,0,0,0,,Yes, I brought your suit\Nto the dry cleaners
+Dialogue: 0,0:13:17.74,0:13:18.54,Default,,0,0,0,,and walked your dogs.
+Dialogue: 0,0:13:18.62,0:13:20.22,Default,,0,0,0,,Actually, the big one bit me.
+Dialogue: 0,0:13:20.30,0:13:22.10,Default,,0,0,0,,Oh, yes, he... he can be playful.
+Dialogue: 0,0:13:22.18,0:13:23.90,Default,,0,0,0,,This is why I was seven minutes late.
+Dialogue: 0,0:13:23.98,0:13:26.62,Default,,0,0,0,,Oh, yes, Mr. Manager,\Nsir, it{\i1} was {\i0}entirely my fault.
+Dialogue: 0,0:13:26.70,0:13:28.78,Default,,0,0,0,,It won't happen again, sir. Have a nice--
+Dialogue: 0,0:13:28.94,0:13:30.26,Default,,0,0,0,,-[cuts call]\N-Oh.
+Dialogue: 0,0:13:30.38,0:13:32.38,Default,,0,0,0,,[Gumball over loudspeaker]\NThis is the police! You're surrounded!
+Dialogue: 0,0:13:32.46,0:13:34.34,Default,,0,0,0,,-Put your hands where I can see them!\N-[gasps]
+Dialogue: 0,0:13:34.42,0:13:37.34,Default,,0,0,0,,Now put your hands on the cash\Nregister and take out $20!
+Dialogue: 0,0:13:37.82,0:13:40.26,Default,,0,0,0,,Now come outside and swap it\Nfor this computer game!
+Dialogue: 0,0:13:40.34,0:13:42.34,Default,,0,0,0,,Hey! What kind of police are you?
+Dialogue: 0,0:13:42.46,0:13:45.10,Default,,0,0,0,,[Gumball] The... super-real police.
+Dialogue: 0,0:13:45.18,0:13:49.42,Default,,0,0,0,,The... Refund Department... of Justice!
+Dialogue: 0,0:13:49.50,0:13:51.06,Default,,0,0,0,,Nice try, kids.
+Dialogue: 0,0:13:51.14,0:13:52.14,Default,,0,0,0,,[Gumball] Darn!
+Dialogue: 0,0:13:54.74,0:13:57.78,Default,,0,0,0,,Oh. Look, kids,\NI'm not gonna give you a refund.
+Dialogue: 0,0:13:57.86,0:14:00.06,Default,,0,0,0,,We're not here to ask for a refund.
+Dialogue: 0,0:14:00.14,0:14:03.86,Default,,0,0,0,,We just want you to look\Nat my new, shiny watch.
+Dialogue: 0,0:14:04.14,0:14:07.22,Default,,0,0,0,,I, eh... It's kind of hard when
+Dialogue: 0,0:14:07.30,0:14:12.34,Default,,0,0,0,,you... swing... it... like... that.
+Dialogue: 0,0:14:12.70,0:14:15.02,Default,,0,0,0,,Did it work? Is he hypnotized?
+Dialogue: 0,0:14:15.10,0:14:16.14,Default,,0,0,0,,Let's test it.
+Dialogue: 0,0:14:16.30,0:14:19.42,Default,,0,0,0,,OK.\NYou're the world's most amazing dancer.
+Dialogue: 0,0:14:27.50,0:14:28.74,Default,,0,0,0,,[both laughing]
+Dialogue: 0,0:14:28.82,0:14:30.06,Default,,0,0,0,,OK, now...
+Dialogue: 0,0:14:30.30,0:14:31.46,Default,,0,0,0,,Now you're an ostrich.
+Dialogue: 0,0:14:31.54,0:14:32.86,Default,,0,0,0,,No, a gorilla!
+Dialogue: 0,0:14:32.94,0:14:34.42,Default,,0,0,0,,A gorilla ostrich!
+Dialogue: 0,0:14:34.62,0:14:37.54,Default,,0,0,0,,[imitates a gorilla and ostrich]
+Dialogue: 0,0:14:38.94,0:14:40.50,Default,,0,0,0,,And have roller skates on!
+Dialogue: 0,0:14:41.38,0:14:43.14,Default,,0,0,0,,[Gumball] And your butt's on fire!
+Dialogue: 0,0:14:48.38,0:14:49.38,Default,,0,0,0,,[groans]
+Dialogue: 0,0:14:50.02,0:14:52.54,Default,,0,0,0,,And now you're a store clerk\Ngiving us a refund?
+Dialogue: 0,0:14:52.62,0:14:54.74,Default,,0,0,0,,Sorry. It's against store policy.
+Dialogue: 0,0:14:54.82,0:14:57.18,Default,,0,0,0,,[sighs] Now your butt's on fire again.
+Dialogue: 0,0:14:57.26,0:14:58.66,Default,,0,0,0,,[Larry screams]
+Dialogue: 0,0:15:01.62,0:15:03.82,Default,,0,0,0,,Oh, come on. I told you-- no refund.
+Dialogue: 0,0:15:03.94,0:15:05.26,Default,,0,0,0,,Oh, no, no, no, no, no.
+Dialogue: 0,0:15:05.38,0:15:07.30,Default,,0,0,0,,We're not going to ask you for a refund.
+Dialogue: 0,0:15:07.42,0:15:09.02,Default,,0,0,0,,We just want two minutes of your time.
+Dialogue: 0,0:15:11.74,0:15:15.62,Default,,0,0,0,,{\i1}Every year, hundreds of children{\i0}\N{\i1}buy faulty computer games{\i0}
+Dialogue: 0,0:15:15.70,0:15:17.82,Default,,0,0,0,,{\i1}and don't get refunds.{\i0}
+Dialogue: 0,0:15:17.98,0:15:19.26,Default,,0,0,0,,{\i1}This is Jimmy.{\i0}
+Dialogue: 0,0:15:20.78,0:15:22.74,Default,,0,0,0,,{\i1}Jimmy really needed a refund,{\i0}
+Dialogue: 0,0:15:22.82,0:15:25.42,Default,,0,0,0,,{\i1}but the store manager{\i0}\N{\i1}wouldn't give it to him.{\i0}
+Dialogue: 0,0:15:25.50,0:15:27.78,Default,,0,0,0,,{\i1}I don't care that you're sad, Jimmy.{\i0}
+Dialogue: 0,0:15:27.90,0:15:29.46,Default,,0,0,0,,{\i1}It's store policy!{\i0}
+Dialogue: 0,0:15:30.26,0:15:32.42,Default,,0,0,0,,{\i1}Jimmy's life is now very bad,{\i0}
+Dialogue: 0,0:15:32.50,0:15:34.14,Default,,0,0,0,,{\i1}and he lives in a shoe box.{\i0}
+Dialogue: 0,0:15:34.74,0:15:35.90,Default,,0,0,0,,{\i1}What's that, Jimmy?{\i0}
+Dialogue: 0,0:15:36.02,0:15:37.38,Default,,0,0,0,,{\i1}Yes, yes, Jimmy.{\i0}
+Dialogue: 0,0:15:37.50,0:15:38.98,Default,,0,0,0,,{\i1}I know you're sad and lonely.{\i0}
+Dialogue: 0,0:15:43.98,0:15:46.62,Default,,0,0,0,,♪{\i1} Refund the world {\i0}♪
+Dialogue: 0,0:15:46.70,0:15:49.62,Default,,0,0,0,,♪{\i1} Refund it sooner {\i0}♪
+Dialogue: 0,0:15:49.70,0:15:55.18,Default,,0,0,0,,♪{\i1} Uphold the rights{\i0}\N{\i1}That little Jimmy had as a consumer {\i0}♪
+Dialogue: 0,0:15:55.74,0:15:58.50,Default,,0,0,0,,♪{\i1} Now he's living in a box {\i0}♪
+Dialogue: 0,0:15:58.62,0:16:01.42,Default,,0,0,0,,♪{\i1} He's a victim of deceit {\i0}♪
+Dialogue: 0,0:16:01.98,0:16:06.98,Default,,0,0,0,,♪{\i1} And even though{\i0}\N{\i1}He still had the receipt {\i0}♪
+Dialogue: 0,0:16:08.42,0:16:09.70,Default,,0,0,0,,Poor Jimmy.
+Dialogue: 0,0:16:09.78,0:16:13.74,Default,,0,0,0,,I... I had no idea\Nit was such a big problem.
+Dialogue: 0,0:16:13.86,0:16:15.74,Default,,0,0,0,,Is there anything I can do?
+Dialogue: 0,0:16:15.82,0:16:18.42,Default,,0,0,0,,Well, you could\Nlook into your heart and...
+Dialogue: 0,0:16:18.50,0:16:19.42,Default,,0,0,0,,Give us a refund?
+Dialogue: 0,0:16:19.50,0:16:22.46,Default,,0,0,0,,-I'm sorry, but no.\N-Well, you leave us no choice, Larry.
+Dialogue: 0,0:16:22.54,0:16:23.58,Default,,0,0,0,,I'm gonna slap myself,
+Dialogue: 0,0:16:23.66,0:16:26.34,Default,,0,0,0,,and Darwin's gonna hold his breath\Nuntil you do something!
+Dialogue: 0,0:16:27.22,0:16:29.02,Default,,0,0,0,,This is on you, Larry!
+Dialogue: 0,0:16:29.10,0:16:32.94,Default,,0,0,0,,Aah! You can just stop all this suffering\Nwith just one word!
+Dialogue: 0,0:16:33.02,0:16:36.70,Default,,0,0,0,,OK, OK! Please stop. Look, maybe I could--\N[whimpers]
+Dialogue: 0,0:16:36.78,0:16:39.62,Default,,0,0,0,,I'm sorry, but "no" means "no."
+Dialogue: 0,0:16:39.90,0:16:40.74,Default,,0,0,0,,Argh!
+Dialogue: 0,0:16:45.42,0:16:46.78,Default,,0,0,0,,Hey, kids! What's up?
+Dialogue: 0,0:16:46.86,0:16:49.18,Default,,0,0,0,,We couldn't get a refund,\Nand now we're really cheesed off.
+Dialogue: 0,0:16:49.26,0:16:50.90,Default,,0,0,0,,Watch your language, young man!
+Dialogue: 0,0:16:50.98,0:16:54.34,Default,,0,0,0,,"Cheese" is not to be\Ninvoked in vain in this house!
+Dialogue: 0,0:16:54.46,0:16:55.98,Default,,0,0,0,,But if it's a refund you're after,
+Dialogue: 0,0:16:56.14,0:16:58.82,Default,,0,0,0,,you've come to the right place--\Nperson-- man-- rabbit.
+Dialogue: 0,0:16:58.90,0:17:00.74,Default,,0,0,0,,Really? Let's go there right now!
+Dialogue: 0,0:17:00.82,0:17:04.54,Default,,0,0,0,,Wait. If you're going to do something,\Nyou got to do it right.
+Dialogue: 0,0:17:04.86,0:17:06.66,Default,,0,0,0,,[rock music plays]
+Dialogue: 0,0:17:09.02,0:17:11.30,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:17:12.62,0:17:14.10,Default,,0,0,0,,Now{\i1} {\i0}how do I look?
+Dialogue: 0,0:17:14.22,0:17:16.14,Default,,0,0,0,,Actually, you look\Nlike your wedding picture.
+Dialogue: 0,0:17:16.22,0:17:18.90,Default,,0,0,0,,Perfect. Now, hand me that game.
+Dialogue: 0,0:17:24.02,0:17:25.70,Default,,0,0,0,,[shuddering]
+Dialogue: 0,0:17:25.78,0:17:27.62,Default,,0,0,0,,What do you want from me, you nut burger?
+Dialogue: 0,0:17:27.70,0:17:29.18,Default,,0,0,0,,Oh, you know what we want.
+Dialogue: 0,0:17:29.26,0:17:32.54,Default,,0,0,0,,We want what's rightfully ours,\Nand we brought our dad!
+Dialogue: 0,0:17:32.62,0:17:36.42,Default,,0,0,0,,-Exactly. Uh.\N-For the last time, I can't!
+Dialogue: 0,0:17:36.50,0:17:38.82,Default,,0,0,0,,I wish to speak to your manager.
+Dialogue: 0,0:17:38.90,0:17:42.34,Default,,0,0,0,,But you don't realize--\Nhe's a vile, cruel beast!
+Dialogue: 0,0:17:43.06,0:17:45.78,Default,,0,0,0,,-Sorry. No refund.\N-Shh.
+Dialogue: 0,0:17:45.98,0:17:47.22,Default,,0,0,0,,Tsk-tsk-tsk.
+Dialogue: 0,0:17:47.42,0:17:48.22,Default,,0,0,0,,OK.
+Dialogue: 0,0:17:48.30,0:17:49.78,Default,,0,0,0,,Here's what's gonna happen.
+Dialogue: 0,0:17:49.98,0:17:53.54,Default,,0,0,0,,I'm gonna return this game\Nand get a refund.
+Dialogue: 0,0:17:53.66,0:17:54.90,Default,,0,0,0,,Look.
+Dialogue: 0,0:17:54.98,0:17:58.34,Default,,0,0,0,,-I'm putting the game on the counter.\N-[whimpers]
+Dialogue: 0,0:17:58.42,0:17:59.90,Default,,0,0,0,,-But--\N-Easy.
+Dialogue: 0,0:17:59.98,0:18:00.86,Default,,0,0,0,,Easy, pal.
+Dialogue: 0,0:18:01.50,0:18:04.58,Default,,0,0,0,,Now, I'm opening the register.
+Dialogue: 0,0:18:04.66,0:18:07.98,Default,,0,0,0,,No, no, no! Sir, sir, sir,\NI wouldn't do that if I were you!
+Dialogue: 0,0:18:08.06,0:18:10.34,Default,,0,0,0,,Well, lucky for me, I'm not you.
+Dialogue: 0,0:18:10.74,0:18:14.34,Default,,0,0,0,,So now I'm going to take what you owe us.
+Dialogue: 0,0:18:14.46,0:18:15.86,Default,,0,0,0,,See my hand?
+Dialogue: 0,0:18:16.34,0:18:19.14,Default,,0,0,0,,Slowly, slowly.
+Dialogue: 0,0:18:19.22,0:18:21.02,Default,,0,0,0,,Wait. Isn't that, like, stealing?
+Dialogue: 0,0:18:21.10,0:18:23.94,Default,,0,0,0,,But you don't understand!\NYou can't take money out of the register!
+Dialogue: 0,0:18:24.02,0:18:25.42,Default,,0,0,0,,You can only put it in!
+Dialogue: 0,0:18:27.82,0:18:29.06,Default,,0,0,0,,[alarm beeping]
+Dialogue: 0,0:18:30.30,0:18:31.46,Default,,0,0,0,,No!
+Dialogue: 0,0:18:31.58,0:18:33.02,Default,,0,0,0,,We're doomed!
+Dialogue: 0,0:18:33.70,0:18:35.74,Default,,0,0,0,,[screams] What's going on?
+Dialogue: 0,0:18:35.82,0:18:37.26,Default,,0,0,0,,He's coming!
+Dialogue: 0,0:18:37.38,0:18:39.18,Default,,0,0,0,,Who's coming?
+Dialogue: 0,0:18:39.26,0:18:42.06,Default,,0,0,0,,-The manager!\N-[Richard screams]
+Dialogue: 0,0:18:42.14,0:18:43.86,Default,,0,0,0,,I'm putting it back! I'm putting it back!
+Dialogue: 0,0:18:43.94,0:18:46.18,Default,,0,0,0,,I'm putting it back!
+Dialogue: 0,0:18:47.30,0:18:49.06,Default,,0,0,0,,[Richard screams]
+Dialogue: 0,0:18:52.06,0:18:53.70,Default,,0,0,0,,Please! Don't hurt me!
+Dialogue: 0,0:18:53.82,0:18:55.38,Default,,0,0,0,,It's not even my fault!
+Dialogue: 0,0:18:55.46,0:18:56.86,Default,,0,0,0,,-It's their fault!\N-What?
+Dialogue: 0,0:18:56.94,0:18:58.18,Default,,0,0,0,,When you said you'd get us a refund,
+Dialogue: 0,0:18:58.26,0:19:00.46,Default,,0,0,0,,we didn't expect you to\Nsteal from the register!
+Dialogue: 0,0:19:00.54,0:19:02.42,Default,,0,0,0,,You know very well I can't be trusted!
+Dialogue: 0,0:19:14.82,0:19:18.14,Default,,0,0,0,,Look at you! I thought you were going\Nto be some huge dude!
+Dialogue: 0,0:19:19.34,0:19:21.38,Default,,0,0,0,,The look on our faces! Whoa!
+Dialogue: 0,0:19:21.46,0:19:23.58,Default,,0,0,0,,I mean, where's the light in your office?
+Dialogue: 0,0:19:23.66,0:19:26.18,Default,,0,0,0,,It must be on the floor\Nin the back of the room or something!
+Dialogue: 0,0:19:27.78,0:19:28.74,Default,,0,0,0,,Phew.
+Dialogue: 0,0:19:28.86,0:19:30.30,Default,,0,0,0,,So, can we have our refund now?
+Dialogue: 0,0:19:30.94,0:19:31.98,Default,,0,0,0,,No refund!
+Dialogue: 0,0:19:32.06,0:19:33.54,Default,,0,0,0,,Oh, come on.
+Dialogue: 0,0:19:33.62,0:19:35.70,Default,,0,0,0,,We've all had a laugh and a little fright,
+Dialogue: 0,0:19:35.82,0:19:37.78,Default,,0,0,0,,but I think it's time to just\Ngive us our money back,
+Dialogue: 0,0:19:37.86,0:19:39.06,Default,,0,0,0,,and we'll be on our way.
+Dialogue: 0,0:19:39.14,0:19:41.70,Default,,0,0,0,,I've had it with you and your brats\Ntrying to mess with my money!
+Dialogue: 0,0:19:41.78,0:19:43.66,Default,,0,0,0,,You think you can steal from me\Nand laugh in my face?
+Dialogue: 0,0:19:43.74,0:19:45.54,Default,,0,0,0,,[laughs] You're adorable!
+Dialogue: 0,0:19:45.66,0:19:48.26,Default,,0,0,0,,But, seriously, though,\Nyou don't want this to get physical.
+Dialogue: 0,0:19:48.38,0:19:49.98,Default,,0,0,0,,You're lucky I'm a pacifist.
+Dialogue: 0,0:19:55.26,0:19:56.38,Default,,0,0,0,,Ow.
+Dialogue: 0,0:19:57.22,0:19:59.06,Default,,0,0,0,,Ow! Get him off! Get him off!
+Dialogue: 0,0:19:59.14,0:20:01.50,Default,,0,0,0,,-Get him off!\N-Go, Dad!
+Dialogue: 0,0:20:02.30,0:20:04.02,Default,,0,0,0,,Come on, Dad! You got him!
+Dialogue: 0,0:20:04.14,0:20:05.42,Default,,0,0,0,,He's inside my pants!
+Dialogue: 0,0:20:05.50,0:20:07.46,Default,,0,0,0,,-Get him out.\N-Yeah, kick his butt, Dad!
+Dialogue: 0,0:20:07.54,0:20:09.22,Default,,0,0,0,,Come on, Dad! You can take him!
+Dialogue: 0,0:20:09.46,0:20:10.94,Default,,0,0,0,,-Dad?\N-Get him off!
+Dialogue: 0,0:20:11.02,0:20:13.54,Default,,0,0,0,,Get him off! Aah! Ow!
+Dialogue: 0,0:20:13.62,0:20:14.98,Default,,0,0,0,,He's not winning, is he?
+Dialogue: 0,0:20:15.30,0:20:18.14,Default,,0,0,0,,-No.\N-What's wrong with you? Ow! Ow!
+Dialogue: 0,0:20:18.22,0:20:20.18,Default,,0,0,0,,Doesn't really hurt that much. But... Ow!
+Dialogue: 0,0:20:20.26,0:20:21.46,Default,,0,0,0,,Oh, no!
+Dialogue: 0,0:20:21.54,0:20:22.74,Default,,0,0,0,,My beautiful face!
+Dialogue: 0,0:20:22.82,0:20:24.14,Default,,0,0,0,,Gumball! Darwin!
+Dialogue: 0,0:20:24.22,0:20:25.94,Default,,0,0,0,,Do something!
+Dialogue: 0,0:20:26.06,0:20:27.58,Default,,0,0,0,,This is getting kind of embarrassing.
+Dialogue: 0,0:20:28.46,0:20:29.30,Default,,0,0,0,,No!
+Dialogue: 0,0:20:29.38,0:20:30.74,Default,,0,0,0,,Don't abandon me, please!
+Dialogue: 0,0:20:30.82,0:20:33.74,Default,,0,0,0,,Ow! Ow! Ow! Aah!
+Dialogue: 0,0:20:33.82,0:20:37.14,Default,,0,0,0,,He's biting my neck\Nwith his little teeth, and it tickles!
+Dialogue: 0,0:20:41.42,0:20:43.74,Default,,0,0,0,,-Stop right there, little man!\N-Yeah!
+Dialogue: 0,0:20:43.82,0:20:46.62,Default,,0,0,0,,-Leave Mr. Dad alone! Otherwise--\N-Otherwise what?
+Dialogue: 0,0:20:46.78,0:20:50.06,Default,,0,0,0,,Otherwise, we'll put\Nthe security video online.
+Dialogue: 0,0:20:50.14,0:20:51.86,Default,,0,0,0,,What do you think the Internet\Nwill say when it sees you
+Dialogue: 0,0:20:51.98,0:20:54.02,Default,,0,0,0,,slapping your customers\Nwith your little hands?
+Dialogue: 0,0:20:54.90,0:20:56.02,Default,,0,0,0,,That it's pretty funny?
+Dialogue: 0,0:20:56.14,0:20:57.34,Default,,0,0,0,,Yeah, it was pretty funny.
+Dialogue: 0,0:20:57.54,0:20:58.70,Default,,0,0,0,,But you'll probably get a modest fine
+Dialogue: 0,0:20:58.82,0:21:00.82,Default,,0,0,0,,and a couple of days of community service.
+Dialogue: 0,0:21:00.90,0:21:01.90,Default,,0,0,0,,So?
+Dialogue: 0,0:21:01.98,0:21:03.82,Default,,0,0,0,,So the shop will be closed.
+Dialogue: 0,0:21:03.90,0:21:07.38,Default,,0,0,0,,-And?\N-And you'll lose money.
+Dialogue: 0,0:21:08.78,0:21:09.78,Default,,0,0,0,,Whoa, whoa, whoa!
+Dialogue: 0,0:21:09.86,0:21:11.46,Default,,0,0,0,,No need to get excited.
+Dialogue: 0,0:21:11.74,0:21:13.70,Default,,0,0,0,,OK, look, I can't give you a refund.
+Dialogue: 0,0:21:13.78,0:21:14.94,Default,,0,0,0,,It's a matter of principle.
+Dialogue: 0,0:21:15.06,0:21:16.78,Default,,0,0,0,,But since I find you quite pathetic,
+Dialogue: 0,0:21:16.86,0:21:20.14,Default,,0,0,0,,I'll give you a 1% discount\Non this new game console.
+Dialogue: 0,0:21:20.26,0:21:22.66,Default,,0,0,0,,That way, you can play the game\Nyou've already got.
+Dialogue: 0,0:21:22.82,0:21:23.70,Default,,0,0,0,,What do you say?
+Dialogue: 0,0:21:23.78,0:21:26.34,Default,,0,0,0,,Hmm. One percent.
+Dialogue: 0,0:21:26.62,0:21:28.54,Default,,0,0,0,,So, $700.
+Dialogue: 0,0:21:28.62,0:21:30.18,Default,,0,0,0,,That's, like, $7 off!
+Dialogue: 0,0:21:30.46,0:21:33.10,Default,,0,0,0,,Now, that's what I call a bargain!
+Dialogue: 0,0:21:33.18,0:21:35.54,Default,,0,0,0,,-Can we have your credit card, Mr. Dad?\N-Totally.
+Dialogue: 0,0:21:35.66,0:21:36.46,Default,,0,0,0,,[all] Whoo-hoo!
+Dialogue: 0,0:21:40.02,0:21:42.26,Default,,0,0,0,,Can't believe I got beat up\Nby a garden gnome.
+Dialogue: 0,0:21:42.34,0:21:44.06,Default,,0,0,0,,Oh, come on. It was pretty funny.
+Dialogue: 0,0:21:44.14,0:21:45.50,Default,,0,0,0,,Like when you were screaming,
+Dialogue: 0,0:21:45.58,0:21:47.70,Default,,0,0,0,,-"No, no, my beautiful face!"\N-[Gumball laughs]
+Dialogue: 0,0:21:47.78,0:21:49.94,Default,,0,0,0,,And when he was pounding on you from above
+Dialogue: 0,0:21:50.06,0:21:52.26,Default,,0,0,0,,and it looked like a tennis ball\Nbouncing on a melon.
+Dialogue: 0,0:21:52.34,0:21:53.54,Default,,0,0,0,,[Gumball and Darwin laugh]
+Dialogue: 0,0:21:57.94,0:22:00.90,Default,,0,0,0,,And thanks to me,\Nwe did get a huge discount on the console.
+Dialogue: 0,0:22:00.98,0:22:02.62,Default,,0,0,0,,Come on! Put the game on!
+Dialogue: 0,0:22:02.70,0:22:03.70,Default,,0,0,0,,Yes!
+Dialogue: 0,0:22:03.94,0:22:06.86,Default,,0,0,0,,[shredding]
+Dialogue: 0,0:22:08.14,0:22:10.02,Default,,0,0,0,,Dad, he sold us a shredder.
+Dialogue: 0,0:22:10.10,0:22:11.42,Default,,0,0,0,,[sighs]
